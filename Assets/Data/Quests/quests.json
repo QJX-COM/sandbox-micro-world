@@ -1,0 +1,47 @@
+{
+  "quests": [
+    {
+      "id": "q001_enter_town",
+      "title": "进入边缘镇",
+      "description": "来到边缘镇，找到酒馆老板赫尔曼。",
+      "stage": 0,
+      "npc": "hermann",
+      "rewards": {
+        "experience": 100,
+        "gold": 50
+      },
+      "phase": 1,
+      "mainQuest": true
+    },
+    {
+      "id": "q002_get_land",
+      "title": "获得你的土地",
+      "description": "从镇长埃德蒙那里获得一块荒地作为你的领地。",
+      "stage": 0,
+      "npc": "edmund",
+      "rewards": {
+        "experience": 150,
+        "gold": 100,
+        "resources": {
+          "wood": 200,
+          "stone": 100
+        }
+      },
+      "phase": 1,
+      "mainQuest": true
+    },
+    {
+      "id": "q003_build_house",
+      "title": "建造你的第一间房",
+      "description": "在你的领地上建造第一间房屋。",
+      "stage": 0,
+      "npc": null,
+      "rewards": {
+        "experience": 200,
+        "gold": 150
+      },
+      "phase": 1,
+      "mainQuest": true
+    }
+  ]
+}
