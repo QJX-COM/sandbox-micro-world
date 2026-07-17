@@ -29,7 +29,6 @@ profiles/
 # ============================
 # IDE
 # ============================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -57,5 +56,3 @@ _CocosBackup/
 Logs/
 *.log
 
-# Game design docs (root copies moved to Documents/)
-GAME_DESIGN*.md
