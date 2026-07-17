@@ -1,0 +1,33 @@
+{
+  "characters": [
+    {
+      "id": "player",
+      "name": "玩家",
+      "description": "主角"
+    },
+    {
+      "id": "hermann",
+      "name": "赫尔曼",
+      "description": "酒馆老板",
+      "affection": 0,
+      "role": "innkeeper",
+      "npcType": "core"
+    },
+    {
+      "id": "edmund",
+      "name": "埃德蒙",
+      "description": "镇长",
+      "affection": 0,
+      "role": "mayor",
+      "npcType": "core"
+    },
+    {
+      "id": "harold",
+      "name": "哈罗德",
+      "description": "铁匠",
+      "affection": 0,
+      "role": "blacksmith",
+      "npcType": "core"
+    }
+  ]
+}

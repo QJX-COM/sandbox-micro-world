@@ -1,0 +1,40 @@
+{
+  "buildings": [
+    {
+      "id": "tent",
+      "name": "帐篷",
+      "description": "简易的临时住所",
+      "prefab": "Prefabs/Buildings/Tent",
+      "cost": {
+        "wood": 20,
+        "stone": 10
+      },
+      "buildTime": 10,
+      "phase": 1
+    },
+    {
+      "id": "wooden_house",
+      "name": "木屋",
+      "description": "简单的木质住所",
+      "prefab": "Prefabs/Buildings/WoodenHouse",
+      "cost": {
+        "wood": 100,
+        "stone": 50
+      },
+      "buildTime": 30,
+      "phase": 1
+    },
+    {
+      "id": "campfire",
+      "name": "篝火",
+      "description": "用于烤食物和取暖",
+      "prefab": "Prefabs/Buildings/Campfire",
+      "cost": {
+        "wood": 10,
+        "stone": 5
+      },
+      "buildTime": 5,
+      "phase": 1
+    }
+  ]
+}

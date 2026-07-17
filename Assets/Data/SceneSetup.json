@@ -1,0 +1,68 @@
+{
+  "sceneSetup": {
+    "name": "MainScene",
+    "description": "Phase 1 主场景 - 边缘镇",
+    "lightSettings": {
+      "ambientLight": { "r": 0.8, "g": 0.8, "b": 0.8 },
+      "mainDirectionalLight": {
+        "rotation": { "x": 50, "y": -30, "z": 0 },
+        "intensity": 1.2,
+        "color": { "r": 1, "g": 1, "b": 1 }
+      }
+    },
+    "terrain": {
+      "size": { "x": 200, "y": 30, "z": 150 },
+      "description": "平坦的主城镇区域"
+    },
+    "skybox": {
+      "type": "skybox",
+      "color": { "r": 0.5, "g": 0.7, "b": 1.0 },
+      "description": "蓝天白云"
+    },
+    "NPCs": [
+      {
+        "name": "Hermann",
+        "position": { "x": 50, "y": 0, "z": 50 },
+        "prefab": "Prefabs/Characters/Hermann",
+        "role": "innkeeper"
+      },
+      {
+        "name": "Edmund",
+        "position": { "x": 80, "y": 0, "z": 60 },
+        "prefab": "Prefabs/Characters/Edmund",
+        "role": "mayor"
+      },
+      {
+        "name": "Harold",
+        "position": { "x": 70, "y": 0, "z": 40 },
+        "prefab": "Prefabs/Characters/Harold",
+        "role": "blacksmith"
+      }
+    ],
+    "buildings": [
+      {
+        "name": "Tavern",
+        "position": { "x": 45, "y": 0, "z": 50 },
+        "prefab": "Prefabs/Buildings/Tavern",
+        "description": "酒馆 - 赫尔曼的地点"
+      },
+      {
+        "name": "TownHall",
+        "position": { "x": 80, "y": 0, "z": 60 },
+        "prefab": "Prefabs/Buildings/TownHall",
+        "description": "镇长府邸 - 埃德蒙的地点"
+      },
+      {
+        "name": "Blacksmith",
+        "position": { "x": 70, "y": 0, "z": 35 },
+        "prefab": "Prefabs/Buildings/Blacksmith",
+        "description": "铁匠铺 - 哈罗德的地点"
+      }
+    ],
+    "playerLand": {
+      "position": { "x": 100, "y": 0, "z": 100 },
+      "size": { "x": 80, "y": 1, "z": 80 },
+      "description": "玩家的初始领地，可以建造建筑"
+    }
+  }
+}
